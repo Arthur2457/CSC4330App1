@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Lists</string>
+
+    <!-- Home screen -->
+    <string name="new_list">New list</string>
+    <string name="rename_list">Rename list</string>
+    <string name="delete_list">Delete list</string>
+    <string name="delete_list_message">Delete \"%1$s\" and everything in it?</string>
+    <string name="hint_list_name">List name</string>
+    <string name="list_options">List options</string>
+    <string name="list_empty">Empty</string>
+    <string name="list_meta">%1$d of %2$d done</string>
+    <string name="empty_lists">No lists yet.\nTap New list to make one.</string>
+
+    <!-- Item screen -->
+    <string name="new_item">New task</string>
+    <string name="edit_item">Edit task</string>
+    <string name="hint_item_text">What needs doing?</string>
+    <string name="empty_items">Nothing here yet.</string>
+    <string name="clear_completed">Clear completed</string>
+
+    <!-- Shared actions -->
+    <string name="action_rename">Rename</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="delete">Delete</string>
+</resources>

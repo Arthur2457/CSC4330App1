@@ -1,0 +1,8 @@
+<resources>
+    <!--
+        The colour a crossed-off task turns. Dark enough to stay readable on a
+        light background; values-night/colors.xml overrides it with a lighter
+        red for dark mode, because this one would be nearly invisible there.
+    -->
+    <color name="item_done">#C62828</color>
+</resources>

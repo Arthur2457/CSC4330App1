@@ -1,0 +1,8 @@
+<resources>
+    <!--
+        DayNight means the app follows the system light/dark setting with no
+        code on our side. NoActionBar means we supply our own MaterialToolbar,
+        which is what setSupportActionBar(binding.toolbar) hooks up.
+    -->
+    <style name="Theme.TodoLists" parent="Theme.Material3.DayNight.NoActionBar" />
+</resources>
